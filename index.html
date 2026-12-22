@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Versa Notes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- MAIN DASHBOARD -->
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2>✦ Versa Notes</h2>
+
+            <p class="sidebar-label">MENU</p>
+
+            <nav>
+                <a href="#" class="active" id="showAllNotes">▤ All Notes</a>
+                <a href="#" id="showFavorites">☆ Favorites</a>
+                <a href="#" id="showRecent">◷ Recent</a>
+                <a href="#" id="showArchived">▱ Archived</a>
+                <a href="#" id="showPinned">📌 Pinned Notes</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#">⚙ Settings</a>
+                <p>Personal Notes Workspace</p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN AREA -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+                <h2>My Notes</h2>
+                <span>Welcome back 👋</span>
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section class="notes-content">
+
+                <!-- PAGE HEADING -->
+                <div class="section-heading">
+                    <div>
+                        <h1>Your Notes</h1>
+                        <p>Capture your thoughts and ideas.</p>
+                    </div>
+                </div>
+
+
+                <!-- NOTE EDITOR -->
+                <section class="note-editor">
+
+                    <input
+                        type="text"
+                        id="noteTitle"
+                        placeholder="Note title..."
+                    >
+
+                    <select id="noteCategory">
+                        <option value="personal">Personal</option>
+                        <option value="work">Work</option>
+                        <option value="programming">Programming</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <textarea
+                        id="noteContent"
+                        placeholder="Write your note..."
+                    ></textarea>
+
+                    <div class="editor-actions">
+                        <button type="button" id="cancelEdit" hidden>
+                            Cancel
+                        </button>
+
+                        <button type="button" id="addNote">
+                            + Add Note
+                        </button>
+                    </div>
+
+                </section>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <section class="notes-controls">
+
+                    <input
+                        type="text"
+                        id="searchNotes"
+                        placeholder="Search your notes..."
+                    >
+
+                    <select id="filterCategory">
+                        <option value="all">All Categories</option>
+                        <option value="personal">Personal</option>
+                        <option value="work">Work</option>
+                        <option value="programming">Programming</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <select id="sortNotes">
+                        <option value="newest">Newest first</option>
+                        <option value="oldest">Oldest first</option>
+                        <option value="alphabetical">Title A-Z</option>
+                    </select>
+
+                </section>
+
+
+                <!-- STATISTICS -->
+                <section class="statistics">
+
+                    <div>
+                        <h3>Active Notes</h3>
+                        <p id="activeCount">0</p>
+                    </div>
+
+                    <div>
+                        <h3>Favorites</h3>
+                        <p id="favoriteCount">0</p>
+                    </div>
+
+                    <div>
+                        <h3>Archived</h3>
+                        <p id="archivedCount">0</p>
+                    </div>
+
+                    <div>
+                        <h3>Pinned</h3>
+                        <p id="pinnedCount">0</p>
+                    </div>
+
+                </section>
+
+
+                <!-- NOTES DISPLAY -->
+                <section class="notes-section">
+                    <div id="notesList" class="notes-grid"></div>
+                </section>
+
+
+                <!-- IMPORT AND EXPORT -->
+                <section class="backup-controls">
+
+                    <button type="button" id="exportNotes">
+                        Export Notes
+                    </button>
+
+                    <label for="importFile" class="import-btn">
+                        Import Notes
+                    </label>
+
+                    <input
+                        type="file"
+                        id="importFile"
+                        accept=".json,application/json"
+                        hidden
+                    >
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
